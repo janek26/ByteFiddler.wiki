@@ -1,5 +1,5 @@
 # **Grobentwurf**
-![](https://github.com/janek26/ByteFiddler/blob/Skizzen/skizzen/hauptseiteskizze.jpeg)
+![](https://github.com/janek26/ByteFiddler/blob/skizzen/hauptseiteskizze.jpeg)
 
 # **Idee Für Buttons**
-![](https://github.com/janek26/ByteFiddler/blob/Skizzen/skizzen/buttonideen.jpeg)
+![](https://github.com/janek26/ByteFiddler/blob/skizzen/buttonideen.jpeg)
